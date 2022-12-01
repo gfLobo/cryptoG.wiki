@@ -14,76 +14,75 @@
 
 
 
-[Demo](https://user-images.githubusercontent.com/79761328/205051806-cedda1c5-230f-4553-a1b1-96710b412dad.mp4)
 
-## Features
-
-- Current Price (in dollars)
-- 7-day Sparkline
+[Demo](https://user-images.githubusercontent.com/79761328/204671243-a93577ce-afe6-4c4c-b049-8fb15ca6b89e.mp4)
 
 
 
-- Percentage of changes in 24h
-- Percentage of changes in 1d
-- Percentage of changes in 7d
-- Percentage of changes in 1 year
+## Funcionalidades
 
-## Stack
+- Preço Atual (em dólares)
+- Sparkline de 7 dias
+- Percentual de mudanças em 24h
+- Percentual de mudanças em 1d
+- Percentual de mudanças em 7d
+- Percentual de mudanças em 1 ano
+## Stack utilizada
 
 **Front-end:** React, Material UI, ApexCharts
 
 
 
-## Docs
+## Documentação da API
 
 
 [Coingecko](https://www.coingecko.com/pt/api/documentation)
 
 
-Routes
+Rotas utilizadas
 
 
-#### All coins
+
+#### Retorna todas as moedas
 
 ```http
   GET /coins/markets
 ```
 
-| Parameters  | Type       | Description                         |
+| Parâmetro   | Tipo       | Descrição                           |
 | :---------- | :--------- | :---------------------------------- |
-| `vs_currency` | `string` | **Required**. The target currency of market data (usd, eur, jpy, etc.) |
-| `order`       | `string` | valid values: market_cap_desc, gecko_desc, gecko_asc, market_cap_asc, market_cap_desc, volume_asc, volume_desc, id_asc, id_desc sort results by field. |
-| `per_page`    | `integer`| Max 100 |
-| `page`        | `integer`| Page |
-| `sparkline`   | `boolean`| Include sparkline 7 days data (eg. true, false)
-
-Default value : false   |
+| `vs_currency` | `string` | **Obrigatório**. O id da moeda em minúsculo. Ex.: Dólar = usd |
+| `order`       | `string` | Valores válidos: market_cap_desc, gecko_desc, gecko_asc, market_cap_asc, market_cap_desc, volume_asc, volume_desc, id_asc, id_desc |
+| `per_page`    | `integer`| Máximo 100 |
+| `page`        | `integer`| Página dos resultados |
+| `sparkline`   | `boolean`| Sparkline de 7 dias   |
 
 
 
 
 
 
-## Run locally
+## Rodando localmente
 
-Clone the project
+Clone o projeto
+
 ```bash
   git clone https://github.com/gfLobo/cryptoG
 ```
 
-Change the directory
+Entre no diretório do projeto
 
 ```bash
   cd cryptoG
 ```
 
-Install all the dependencys
+Instale as dependências
 
 ```bash
   npm install
 ```
 
-Run
+Start o projeto em desenvolvimento
 
 ```bash
   npm run dev
@@ -92,11 +91,13 @@ Run
 
 ## Deploy
 
+Deploy utilizado na demonstração:
+
 ### Vercel
 
 <img src="https://www.solutionsgroup.digital/imgs/vercel.png" width="10%" />
 
-## License
+## Licença
 
 [MIT](https://github.com/gfLobo/cryptoG/blob/master/LICENSE.md)
 
